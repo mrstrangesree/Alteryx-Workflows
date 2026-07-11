@@ -35,7 +35,7 @@ The goal of this repository is to:
 
 ## 📌 Repository Contents
 
-This package may contain:
+The package may contain:
 
 - `.yxmd` — Alteryx Workflow files
 - `.yxzp` — Alteryx Packaged Workflows
