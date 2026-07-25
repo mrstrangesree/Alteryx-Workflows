@@ -57,7 +57,7 @@ print(pyarrow.__version__)
 
 ---
 
-# Workflow 1 - Get List of Parquet Files
+# Container 1 - Get List of Parquet Files
 
 ## Objective
 
@@ -119,7 +119,7 @@ Alteryx.write(df,1)
 
 ---
 
-# Workflow 2 - Read One Parquet File
+# Container 2 - Read One Parquet File
 
 ## Objective
 
@@ -174,7 +174,7 @@ The Browse tool displays the records contained in the selected Parquet file.
 
 ---
 
-# Workflow 3 - Read All Parquet Files
+# Container 3 - Read All Parquet Files
 
 ## Objective
 
